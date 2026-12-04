@@ -21,7 +21,7 @@ A Python package for interacting with the DeepSeek AI chat API. This package pro
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/yourusername/deepseek4free.git
+git clone https://github.com/xtekky/deepseek4free.git
 cd deepseek4free
 ```
 
